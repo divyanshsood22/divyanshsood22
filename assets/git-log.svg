@@ -74,8 +74,8 @@
     <g class="row" style="animation-delay:1.75s">
       <rect x="28" y="275" width="12" height="12" rx="3"
         fill="#2f7bff" stroke="#2f7bff" stroke-width="2"/>
-      <text x="58" y="286" class="hash">13b0ab3</text>
-      <text x="122" y="286" class="msg">main: removed the testimonials section<tspan class="repo"> · sam-portfolio</tspan></text>
-      <text x="846" y="286" class="date" text-anchor="end">Oct 2026</text>
+      <text x="58" y="286" class="hash">e5dd6d1</text>
+      <text x="122" y="286" class="msg">chore: ignore local cookie files<tspan class="repo"> · WebNotifier</tspan></text>
+      <text x="846" y="286" class="date" text-anchor="end">Sep 2026</text>
     </g>
 </svg>
