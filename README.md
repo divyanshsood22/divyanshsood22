@@ -29,6 +29,8 @@ Hi 👋, I'm Divyansh Sood, a developer committed to building practical, well-st
     </a>
 </div>
 
-<p align="center">
+<br>
+
+<div align="center">
     <img src="./assets/git-log.svg" alt="Recent GitHub activity as a git log" width="880"/>
-</p>
+</div>
