@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="332" viewBox="0 0 880 332" role="img" aria-label="Recent GitHub activity as a git log">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="258" viewBox="0 0 880 258" role="img" aria-label="Recent GitHub activity as a git log">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#081631"/>
@@ -30,17 +30,17 @@
       .row, .rail { animation: none; opacity: 1; }
     }
   </style>
-  <rect x="1" y="1" width="878" height="330" rx="18" fill="url(#bg)" stroke="#14315e" stroke-width="1.5"/>
+  <rect x="1" y="1" width="878" height="256" rx="18" fill="url(#bg)" stroke="#14315e" stroke-width="1.5"/>
   <rect x="28" y="34" width="12" height="12" rx="3" fill="#2f7bff"/>
   <text x="52" y="46" class="title">activity</text>
   <text x="140" y="46" class="cmd">git log --graph</text>
-  <line class="rail" x1="34" y1="52" x2="34" y2="281" stroke="#1d4ed8" stroke-width="2.5"/>
+  <line class="rail" x1="34" y1="52" x2="34" y2="207" stroke="#1d4ed8" stroke-width="2.5"/>
     <g class="row" style="animation-delay:0.00s">
       <rect x="28" y="90" width="12" height="12" rx="3"
         fill="#071228" stroke="#2f7bff" stroke-width="2"/>
-      <text x="58" y="101" class="hash">67767ee</text>
+      <text x="58" y="101" class="hash">66ed986</text>
       <text x="122" y="101" class="head">(HEAD → main)</text>
-      <text x="252" y="101" class="msg">revert: restore original portfolio<tspan class="repo"> · portfolio</tspan></text>
+      <text x="252" y="101" class="msg">chore: remove unused room and upg…<tspan class="repo"> · portfolio</tspan></text>
       <text x="846" y="101" class="date" text-anchor="end">today</text>
     </g>
     <g class="row" style="animation-delay:0.35s">
@@ -63,19 +63,5 @@
       <text x="58" y="212" class="hash">083f693</text>
       <text x="122" y="212" class="msg">feat(admin): tab navigation for admin dashbo…<tspan class="repo"> · watchfolio</tspan></text>
       <text x="846" y="212" class="date" text-anchor="end">this week</text>
-    </g>
-    <g class="row" style="animation-delay:1.40s">
-      <rect x="28" y="238" width="12" height="12" rx="3"
-        fill="#2f7bff" stroke="#2f7bff" stroke-width="2"/>
-      <text x="58" y="249" class="hash">ea6bc6f</text>
-      <text x="122" y="249" class="msg">Add v1.1 screenshots<tspan class="repo"> · expense-ledger</tspan></text>
-      <text x="846" y="249" class="date" text-anchor="end">last week</text>
-    </g>
-    <g class="row" style="animation-delay:1.75s">
-      <rect x="28" y="275" width="12" height="12" rx="3"
-        fill="#2f7bff" stroke="#2f7bff" stroke-width="2"/>
-      <text x="58" y="286" class="hash">e5dd6d1</text>
-      <text x="122" y="286" class="msg">chore: ignore local cookie files<tspan class="repo"> · WebNotifier</tspan></text>
-      <text x="846" y="286" class="date" text-anchor="end">Sep 2026</text>
     </g>
 </svg>
