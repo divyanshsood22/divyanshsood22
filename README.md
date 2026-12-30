@@ -12,6 +12,7 @@
 Hi 👋, I'm Divyansh Sood, a developer committed to building practical, well-structured solutions with a focus on backend development and system efficiency. I manage creator communities, work closely with content teams, and enjoy turning ideas into functional products that actually solve problems. I’m continuously improving my skills in different fields, while staying involved in leadership and project management. I am open for collaborations, technical contributions, or any opportunity where solid execution matters more than fluff.
 </div>
 
+
 <div align = "center">
 
 &nbsp;
@@ -28,3 +29,6 @@ Hi 👋, I'm Divyansh Sood, a developer committed to building practical, well-st
     </a>
 </div>
 
+<p align="center">
+    <img src="./assets/git-log.svg" alt="Recent GitHub activity as a git log" width="880"/>
+</p>

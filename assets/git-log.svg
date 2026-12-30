@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="332" viewBox="0 0 880 332" role="img" aria-label="Recent GitHub activity as a git log">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#081631"/>
+      <stop offset="1" stop-color="#040b1d"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 14.5px; }
+    .title { fill: #dbeafe; font-weight: 700; }
+    .cmd { fill: #7aa2d6; }
+    .hash { fill: #60a5fa; }
+    .head { fill: #38bdf8; }
+    .msg { fill: #e2efff; }
+    .repo { fill: #5b84c4; }
+    .date { fill: #7aa2d6; font-size: 13px; }
+    .row { opacity: 0; animation: rowIn 16s ease infinite; }
+    .rail { transform-origin: 34px 44px; animation: railIn 16s ease infinite; }
+    @keyframes rowIn {
+      0% { opacity: 0; transform: translateX(-8px); }
+      5%, 90% { opacity: 1; transform: translateX(0); }
+      97%, 100% { opacity: 0; transform: translateX(0); }
+    }
+    @keyframes railIn {
+      0% { transform: scaleY(0); }
+      14%, 90% { transform: scaleY(1); }
+      97%, 100% { transform: scaleY(1); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .row, .rail { animation: none; opacity: 1; }
+    }
+  </style>
+  <rect x="1" y="1" width="878" height="330" rx="18" fill="url(#bg)" stroke="#14315e" stroke-width="1.5"/>
+  <rect x="28" y="34" width="12" height="12" rx="3" fill="#2f7bff"/>
+  <text x="52" y="46" class="title">activity</text>
+  <text x="140" y="46" class="cmd">git log --graph</text>
+  <line class="rail" x1="34" y1="52" x2="34" y2="281" stroke="#1d4ed8" stroke-width="2.5"/>
+    <g class="row" style="animation-delay:0.00s">
+      <rect x="28" y="90" width="12" height="12" rx="3"
+        fill="#071228" stroke="#2f7bff" stroke-width="2"/>
+      <text x="58" y="101" class="hash">67767ee</text>
+      <text x="122" y="101" class="head">(HEAD → main)</text>
+      <text x="252" y="101" class="msg">revert: restore original portfolio<tspan class="repo"> · portfolio</tspan></text>
+      <text x="846" y="101" class="date" text-anchor="end">today</text>
+    </g>
+    <g class="row" style="animation-delay:0.35s">
+      <rect x="28" y="127" width="12" height="12" rx="3"
+        fill="#2f7bff" stroke="#2f7bff" stroke-width="2"/>
+      <text x="58" y="138" class="hash">1d877e7</text>
+      <text x="122" y="138" class="msg">feat(resume): update skills, projects, links and…<tspan class="repo"> · resume</tspan></text>
+      <text x="846" y="138" class="date" text-anchor="end">yesterday</text>
+    </g>
+    <g class="row" style="animation-delay:0.70s">
+      <rect x="28" y="164" width="12" height="12" rx="3"
+        fill="#2f7bff" stroke="#2f7bff" stroke-width="2"/>
+      <text x="58" y="175" class="hash">cb48661</text>
+      <text x="122" y="175" class="msg">fix(admin): route nested admin paths to the fun…<tspan class="repo"> · hisably</tspan></text>
+      <text x="846" y="175" class="date" text-anchor="end">yesterday</text>
+    </g>
+    <g class="row" style="animation-delay:1.05s">
+      <rect x="28" y="201" width="12" height="12" rx="3"
+        fill="#2f7bff" stroke="#2f7bff" stroke-width="2"/>
+      <text x="58" y="212" class="hash">083f693</text>
+      <text x="122" y="212" class="msg">feat(admin): tab navigation for admin dashbo…<tspan class="repo"> · watchfolio</tspan></text>
+      <text x="846" y="212" class="date" text-anchor="end">this week</text>
+    </g>
+    <g class="row" style="animation-delay:1.40s">
+      <rect x="28" y="238" width="12" height="12" rx="3"
+        fill="#2f7bff" stroke="#2f7bff" stroke-width="2"/>
+      <text x="58" y="249" class="hash">ea6bc6f</text>
+      <text x="122" y="249" class="msg">Add v1.1 screenshots<tspan class="repo"> · expense-ledger</tspan></text>
+      <text x="846" y="249" class="date" text-anchor="end">last week</text>
+    </g>
+    <g class="row" style="animation-delay:1.75s">
+      <rect x="28" y="275" width="12" height="12" rx="3"
+        fill="#2f7bff" stroke="#2f7bff" stroke-width="2"/>
+      <text x="58" y="286" class="hash">13b0ab3</text>
+      <text x="122" y="286" class="msg">main: removed the testimonials section<tspan class="repo"> · sam-portfolio</tspan></text>
+      <text x="846" y="286" class="date" text-anchor="end">Oct 2026</text>
+    </g>
+</svg>
