@@ -41,27 +41,27 @@
       <text x="58" y="101" class="hash">66ed986</text>
       <text x="122" y="101" class="head">(HEAD → main)</text>
       <text x="252" y="101" class="msg">chore: remove unused room and upg…<tspan class="repo"> · portfolio</tspan></text>
-      <text x="846" y="101" class="date" text-anchor="end">today</text>
+      <text x="846" y="101" class="date" text-anchor="end">yesterday</text>
     </g>
     <g class="row" style="animation-delay:0.35s">
       <rect x="28" y="127" width="12" height="12" rx="3"
         fill="#2f7bff" stroke="#2f7bff" stroke-width="2"/>
       <text x="58" y="138" class="hash">1d877e7</text>
       <text x="122" y="138" class="msg">feat(resume): update skills, projects, links and…<tspan class="repo"> · resume</tspan></text>
-      <text x="846" y="138" class="date" text-anchor="end">yesterday</text>
+      <text x="846" y="138" class="date" text-anchor="end">this week</text>
     </g>
     <g class="row" style="animation-delay:0.70s">
       <rect x="28" y="164" width="12" height="12" rx="3"
         fill="#2f7bff" stroke="#2f7bff" stroke-width="2"/>
       <text x="58" y="175" class="hash">cb48661</text>
       <text x="122" y="175" class="msg">fix(admin): route nested admin paths to the fun…<tspan class="repo"> · hisably</tspan></text>
-      <text x="846" y="175" class="date" text-anchor="end">yesterday</text>
+      <text x="846" y="175" class="date" text-anchor="end">this week</text>
     </g>
     <g class="row" style="animation-delay:1.05s">
       <rect x="28" y="201" width="12" height="12" rx="3"
         fill="#2f7bff" stroke="#2f7bff" stroke-width="2"/>
       <text x="58" y="212" class="hash">083f693</text>
       <text x="122" y="212" class="msg">feat(admin): tab navigation for admin dashbo…<tspan class="repo"> · watchfolio</tspan></text>
-      <text x="846" y="212" class="date" text-anchor="end">this week</text>
+      <text x="846" y="212" class="date" text-anchor="end">last week</text>
     </g>
 </svg>
